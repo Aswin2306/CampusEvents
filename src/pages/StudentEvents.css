@@ -1,0 +1,357 @@
+
+.student-events-page {
+  min-height: 100vh;
+  background: #f6f8fc;
+  color: #172033;
+}
+
+.student-events-header {
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #e8edf5;
+}
+
+.student-events-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: #172033;
+  font-size: 20px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.student-events-brand-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #243f8f;
+  color: #ffffff;
+}
+
+.student-events-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.student-events-nav a,
+.student-events-nav span {
+  color: #657087;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.student-events-nav .student-events-nav-active {
+  color: #243f8f;
+}
+
+.student-events-nav button {
+  padding: 10px 17px;
+  border: 1px solid #dce3ef;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #26344d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.student-events-main {
+  width: min(1180px, 86%);
+  margin: 0 auto;
+  padding: 42px 0 80px;
+}
+
+.student-events-hero {
+  padding: 46px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #172c68, #3155a7);
+  color: #ffffff;
+}
+
+.student-events-kicker {
+  display: block;
+  color: #7186c0;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.student-events-hero .student-events-kicker {
+  color: #c4d2ff;
+}
+
+.student-events-hero h1 {
+  max-width: 700px;
+  margin: 14px 0 10px;
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.12;
+}
+
+.student-events-hero > p {
+  max-width: 650px;
+  margin: 0;
+  color: #dbe4ff;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.student-events-summary {
+  display: flex;
+  gap: 45px;
+  margin-top: 32px;
+}
+
+.student-events-summary div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.student-events-summary strong {
+  font-size: 28px;
+}
+
+.student-events-summary span {
+  color: #dbe4ff;
+  font-size: 13px;
+}
+
+.student-events-content {
+  margin-top: 48px;
+}
+
+.student-events-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.student-events-heading h2 {
+  margin: 7px 0 0;
+  color: #172033;
+  font-size: 28px;
+}
+
+.student-events-filters {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.student-events-filters input,
+.student-events-filters select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 15px;
+  border: 1px solid #dce3ef;
+  border-radius: 10px;
+  outline: none;
+  background: #ffffff;
+  color: #172033;
+  font: inherit;
+}
+
+.student-events-filters input:focus,
+.student-events-filters select:focus {
+  border-color: #4264b4;
+  box-shadow: 0 0 0 3px #4264b41a;
+}
+
+.student-events-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.student-event-card {
+  min-width: 0;
+  padding: 25px;
+  border: 1px solid #e6ebf3;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 7px 25px #1b31500a;
+}
+
+.student-event-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.student-event-category,
+.student-event-registered {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #edf2ff;
+  color: #294b9a;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.student-event-registered {
+  background: #e8f7ee;
+  color: #187044;
+}
+
+.student-event-card h3 {
+  margin: 18px 0 9px;
+  color: #172033;
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.student-event-description {
+  min-height: 48px;
+  margin: 0;
+  color: #68748a;
+  font-size: 14px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.student-event-details {
+  display: grid;
+  gap: 14px;
+  margin-top: 23px;
+  padding-top: 20px;
+  border-top: 1px solid #edf0f5;
+}
+
+.student-event-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.student-event-details span {
+  color: #8993a5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.student-event-details strong {
+  color: #344158;
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.student-event-card-actions {
+  margin-top: 22px;
+}
+
+.student-event-register,
+.student-event-cancel {
+  width: 100%;
+  min-height: 46px;
+  border: 0;
+  border-radius: 9px;
+  background: #294b9a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.student-event-cancel {
+  border: 1px solid #e5caca;
+  background: #fff5f5;
+  color: #a63b3b;
+}
+
+.student-event-register:disabled,
+.student-event-cancel:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.student-events-empty {
+  padding: 55px 20px;
+  border: 1px dashed #d5ddeb;
+  border-radius: 16px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.student-events-empty-icon {
+  color: #4264b4;
+  font-size: 30px;
+}
+
+.student-events-empty h3 {
+  margin: 12px 0 7px;
+}
+
+.student-events-empty p {
+  margin: 0;
+  color: #778297;
+  font-size: 14px;
+}
+
+.student-events-alert {
+  margin-bottom: 18px;
+  padding: 13px 16px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+.student-events-alert-error {
+  background: #fff0f0;
+  color: #a52f2f;
+}
+
+.student-events-alert-success {
+  background: #eaf8ef;
+  color: #176b3c;
+}
+
+@media (max-width: 760px) {
+  .student-events-header {
+    padding: 15px 5%;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .student-events-nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .student-events-main {
+    width: 90%;
+    padding-top: 25px;
+  }
+
+  .student-events-hero {
+    padding: 30px 24px;
+  }
+
+  .student-events-summary {
+    gap: 28px;
+  }
+
+  .student-events-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .student-events-grid {
+    grid-template-columns: 1fr;
+  }
+}

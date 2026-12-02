@@ -1,0 +1,405 @@
+
+.admin-registrations-layout {
+  min-height: 100vh;
+  display: flex;
+  background: #f5f7fc;
+  color: #172033;
+}
+
+.admin-registrations-sidebar {
+  width: 245px;
+  min-width: 245px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 20px;
+  background: #172b58;
+  color: white;
+}
+
+.admin-registrations-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 18px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.admin-registrations-brand-icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #5578e8;
+}
+
+.admin-registrations-menu-label {
+  margin: 45px 0 14px;
+  color: #aebcdd;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.admin-registrations-nav {
+  display: grid;
+  gap: 8px;
+}
+
+.admin-registrations-nav a {
+  padding: 13px;
+  border-radius: 9px;
+  color: #dce5fa;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.admin-registrations-nav a.active,
+.admin-registrations-nav a:hover {
+  background: #304a7e;
+  color: white;
+}
+
+.admin-registrations-sidebar-bottom {
+  display: grid;
+  gap: 15px;
+  margin-top: auto;
+  padding-top: 25px;
+  border-top: 1px solid #3a4d73;
+  color: #dce5fa;
+  font-size: 13px;
+}
+
+.admin-registrations-sidebar-bottom button {
+  width: fit-content;
+  padding: 0;
+  border: none;
+  background: none;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.admin-registrations-main {
+  flex: 1;
+  min-width: 0;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 38px 5%;
+}
+
+.admin-registrations-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.admin-registrations-header > div > span,
+.admin-registrations-panel-heading > div > span {
+  color: #3157c8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.admin-registrations-header h1 {
+  margin: 9px 0 5px;
+  font-size: 30px;
+}
+
+.admin-registrations-header p {
+  margin: 0;
+  color: #687386;
+  font-size: 14px;
+}
+
+.admin-registrations-back {
+  color: #3157c8;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.admin-registration-stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 25px;
+}
+
+.admin-registration-stats article {
+  padding: 19px;
+  border: 1px solid #e7eaf1;
+  border-radius: 12px;
+  background: white;
+}
+
+.admin-registration-stats span {
+  display: block;
+  color: #687386;
+  font-size: 12px;
+}
+
+.admin-registration-stats strong {
+  display: block;
+  margin-top: 12px;
+  font-size: 27px;
+}
+
+.admin-registrations-panel {
+  padding: 25px;
+  border: 1px solid #e7eaf1;
+  border-radius: 14px;
+  background: white;
+}
+
+.admin-registrations-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.admin-registrations-panel-heading h2 {
+  margin: 8px 0 0;
+  font-size: 21px;
+}
+
+.admin-registrations-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.admin-registrations-panel-actions button {
+  padding: 10px 14px;
+  border: 1px solid #d8deea;
+  border-radius: 8px;
+  background: white;
+  color: #3157c8;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-registrations-panel-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-registrations-panel-actions .admin-registration-export {
+  border-color: #3157c8;
+  background: #3157c8;
+  color: white;
+}
+
+.admin-registrations-filters {
+  display: grid;
+  grid-template-columns: minmax(200px, 1.5fr) repeat(3, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 24px 0;
+}
+
+.admin-registrations-filters input,
+.admin-registrations-filters select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #d8deea;
+  border-radius: 8px;
+  background: white;
+  color: #172033;
+  font: inherit;
+  font-size: 12px;
+}
+
+.admin-registrations-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-registrations-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-registrations-table th {
+  padding: 14px 12px;
+  background: #f6f8fc;
+  color: #687386;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.admin-registrations-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #edf0f5;
+  color: #536075;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.admin-registration-student {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-registration-student > span {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #edf1ff;
+  color: #3157c8;
+  font-weight: 800;
+}
+
+.admin-registration-student div {
+  display: grid;
+  gap: 4px;
+}
+
+.admin-registration-student strong,
+.admin-registrations-table td > strong {
+  color: #172033;
+  font-size: 12px;
+}
+
+.admin-registration-student small,
+.admin-registration-subtext {
+  display: block;
+  color: #8a94a6;
+  font-size: 11px;
+}
+
+.admin-registration-status,
+.admin-attendance-status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: #edf1ff;
+  color: #3157c8;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.admin-registration-status.cancelled,
+.admin-attendance-status.absent {
+  background: #feecec;
+  color: #c03939;
+}
+
+.admin-registration-status.registered,
+.admin-attendance-status.present {
+  background: #e6f7ed;
+  color: #168044;
+}
+
+.admin-attendance-status.not_marked {
+  background: #fff3d8;
+  color: #946200;
+}
+
+.admin-registrations-empty {
+  padding: 48px 15px;
+  color: #687386;
+  text-align: center;
+}
+
+.admin-registrations-empty h3 {
+  color: #172033;
+}
+
+.admin-registrations-error {
+  margin-bottom: 18px;
+  padding: 13px 15px;
+  border-radius: 8px;
+  background: #feecec;
+  color: #b83232;
+  font-size: 13px;
+}
+
+.admin-registrations-count {
+  margin: 18px 0 0;
+  color: #8a94a6;
+  font-size: 12px;
+}
+
+.admin-registrations-footer {
+  margin-top: 30px;
+  color: #8a94a6;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 1100px) {
+  .admin-registration-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .admin-registrations-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .admin-registrations-layout {
+    flex-direction: column;
+  }
+
+  .admin-registrations-sidebar {
+    width: auto;
+    min-width: 0;
+    min-height: auto;
+    padding: 18px 20px;
+  }
+
+  .admin-registrations-menu-label {
+    margin-top: 20px;
+  }
+
+  .admin-registrations-sidebar-bottom {
+    margin-top: 18px;
+  }
+
+  .admin-registrations-main {
+    padding: 25px 16px;
+  }
+
+  .admin-registrations-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-registration-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-registrations-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-registrations-filters {
+    grid-template-columns: 1fr;
+  }
+}
+.admin-registrations-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  flex-direction: row;
+  flex-shrink: 0;
+}

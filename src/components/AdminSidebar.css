@@ -1,0 +1,100 @@
+
+.shared-admin-sidebar {
+  width: 245px;
+  min-width: 245px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 20px;
+  box-sizing: border-box;
+  background: #172b58;
+  color: white;
+}
+
+.shared-admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 18px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.shared-admin-brand-icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #5578e8;
+}
+
+.shared-admin-menu-label {
+  margin: 45px 0 14px;
+  color: #aebcdd;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.shared-admin-navigation {
+  display: grid;
+  gap: 8px;
+}
+
+.shared-admin-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px;
+  border-radius: 9px;
+  color: #dce5fa;
+  font-size: 13px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.shared-admin-menu-item:hover,
+.shared-admin-menu-item.active {
+  background: #304a7e;
+  color: white;
+}
+
+.shared-admin-sidebar-bottom {
+  display: grid;
+  gap: 15px;
+  margin-top: auto;
+  padding-top: 25px;
+  border-top: 1px solid #3a4d73;
+  color: #dce5fa;
+  font-size: 13px;
+}
+
+.shared-admin-sidebar-bottom button {
+  width: fit-content;
+  padding: 0;
+  border: none;
+  background: none;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .shared-admin-sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 18px 20px;
+  }
+
+  .shared-admin-menu-label {
+    margin-top: 20px;
+  }
+
+  .shared-admin-sidebar-bottom {
+    margin-top: 18px;
+  }
+}
+

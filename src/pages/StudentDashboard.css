@@ -1,0 +1,409 @@
+
+.student-layout {
+  min-height: 100vh;
+  display: flex;
+  background: #f5f8f4;
+  color: #17231f;
+}
+
+.student-sidebar {
+  width: 255px;
+  background: #fff;
+  border-right: 1px solid #e6ece5;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  min-height: 100vh;
+}
+
+.student-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin: 0 0 55px 8px;
+}
+
+.sidebar-label {
+  color: #9ba79e;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  margin: 0 0 15px 10px;
+}
+
+.student-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.student-nav-item {
+  padding: 13px 12px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #758279;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.student-nav-item span {
+  font-size: 17px;
+}
+
+.student-nav-item.active,
+.student-nav-item:hover {
+  color: #176b52;
+  background: #edf5ee;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  border-top: 1px solid #e8eee8;
+  padding-top: 20px;
+}
+
+.student-mini-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px;
+}
+
+.student-avatar,
+.student-top-avatar {
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  background: #dceee0;
+  color: #176b52;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+}
+
+.student-mini-profile strong,
+.student-mini-profile span {
+  display: block;
+  font-size: 11px;
+}
+
+.student-mini-profile span {
+  color: #95a096;
+  margin-top: 4px;
+}
+
+.logout-button {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: #a45b55;
+  padding: 13px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.student-main {
+  flex: 1;
+  min-width: 0;
+  padding: 30px 5%;
+}
+
+.student-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.student-topbar p {
+  font-size: 12px;
+  color: #8b968e;
+  margin: 7px 0 0;
+}
+
+.student-top-avatar {
+  width: 42px;
+  height: 42px;
+  font-size: 17px;
+}
+
+.student-welcome {
+  min-height: 230px;
+  padding: 38px 42px;
+  border-radius: 10px;
+  background:
+    radial-gradient(circle at 85% 45%, #398769 0%, transparent 40%),
+    #155d49;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.welcome-label {
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 800;
+  color: #c1dfcb;
+}
+
+.student-welcome h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 37px;
+  letter-spacing: -2px;
+  margin: 15px 0 8px;
+}
+
+.student-welcome h1 span {
+  color: #d5e991;
+}
+
+.student-welcome p {
+  color: #d4e4d9;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.welcome-button {
+  display: inline-block;
+  padding: 12px 17px;
+  border-radius: 6px;
+  background: #d5e991;
+  color: #155d49;
+  font-size: 11px;
+  font-weight: 800;
+  margin-top: 14px;
+}
+
+.welcome-art {
+  width: 150px;
+  height: 150px;
+  flex-shrink: 0;
+  border: 1px solid #ffffff70;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #d5e991;
+  font-family: 'Manrope', sans-serif;
+  font-size: 75px;
+  font-weight: 800;
+  margin-right: 35px;
+}
+
+.student-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+  margin: 28px 0;
+}
+
+.student-stat-card,
+.student-content-card,
+.student-profile-card {
+  background: white;
+  border: 1px solid #e7ede6;
+  border-radius: 8px;
+  padding: 23px;
+}
+
+.student-stat-card > span {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #849188;
+}
+
+.student-stat-card strong {
+  display: block;
+  font-family: 'Manrope', sans-serif;
+  font-size: 34px;
+  margin: 12px 0 5px;
+}
+
+.student-stat-card p {
+  color: #9aa49d;
+  font-size: 10px;
+  margin: 0;
+}
+
+.student-content-card,
+.student-profile-card {
+  margin-bottom: 22px;
+}
+
+.student-content-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.student-content-heading h2,
+.student-profile-card h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 20px;
+  letter-spacing: -0.7px;
+  margin: 8px 0 0;
+}
+
+.coming-label {
+  color: #7b8d81;
+  background: #edf5ee;
+  padding: 8px 11px;
+  border-radius: 5px;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.student-empty {
+  min-height: 195px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.student-empty .empty-icon {
+  margin-bottom: 10px;
+}
+
+.student-empty h3 {
+  font-size: 14px;
+  margin: 0;
+}
+
+.student-empty p {
+  color: #8c978f;
+  font-size: 11px;
+  line-height: 1.8;
+  max-width: 360px;
+}
+
+.student-empty a {
+  color: #176b52;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.profile-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.profile-details div span,
+.profile-details div strong {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.profile-details div span {
+  color: #94a097;
+  font-size: 10px;
+  margin-bottom: 8px;
+}
+
+.profile-details div strong {
+  font-size: 12px;
+}
+
+.student-footer {
+  text-align: center;
+  padding: 25px;
+  color: #98a49b;
+  font-size: 10px;
+}
+
+.student-loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  color: #176b52;
+  font-size: 14px;
+}
+
+@media (max-width: 850px) {
+  .student-sidebar {
+    width: 210px;
+  }
+
+  .student-main {
+    padding: 25px 3%;
+  }
+
+  .welcome-art {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .student-layout {
+    display: block;
+  }
+
+  .student-sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 17px;
+  }
+
+  .student-brand {
+    margin: 0 0 18px;
+  }
+
+  .sidebar-label,
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .student-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 5px;
+  }
+
+  .student-nav-item {
+    white-space: nowrap;
+    font-size: 10px;
+    padding: 10px;
+  }
+
+  .student-main {
+    padding: 22px 15px;
+  }
+
+  .student-welcome {
+    padding: 27px 23px;
+  }
+
+  .student-welcome h1 {
+    font-size: 29px;
+  }
+
+  .welcome-art {
+    display: none;
+  }
+
+  .student-stats {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .profile-details {
+    grid-template-columns: 1fr;
+  }
+}
